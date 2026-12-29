@@ -1,0 +1,17 @@
+{
+ "name": "scn4_otoc",
+ "group": "P4_SCENE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference: clicks only",
+ "metric": "val point mIoU (4 classes)",
+ "value": 0.589,
+ "chance": 0.4746,
+ "first10_loss": 0.51531,
+ "last10_loss": 0.00522,
+ "gpu_h": 0.493,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 10:45",
+ "notes": "One Thing One Click (Liu et al. 2021): one labelled point per object, label propagation over super-voxels with a learned feature affinity, three self-training rounds; class IoU [0.972, 0.475, 0.497, 0.412], reference [0.955, 0.5, 0.227, 0.217]; 8000 steps, batch 8; 74993 clicks, 0.153 % of the points; peak VRAM 5.0 GiB; seed 777"
+}
